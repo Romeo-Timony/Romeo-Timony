@@ -3,7 +3,7 @@
 # Роман Тимошенко · Romeo Timony
 
 **Technical Project Manager · Senior Fullstack QA · AI & Automation Engineer**  
-*Текущий проект / Current Focus:* **RomeoWorks**
+*Текущий проект / Current Focus:* **RomeoWorx**
 
 [![Live AI Portfolio](https://img.shields.io/badge/Live_AI_Portfolio-ask--romeo.ru-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ask-romeo.ru)
 [![Telegram](https://img.shields.io/badge/Telegram-@romeo__timony-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/romeo_timony)
@@ -29,9 +29,9 @@
 
 ---
 
-### Текущий проект — RomeoWorks
+### Текущий проект — RomeoWorx
 
-Сейчас я развиваю собственную продуктовую и R&D-практику **RomeoWorks** — здесь я создаю и тестирую практичные AI-инструменты, системы автоматизации и контроля качества, которые можно напрямую адаптировать под задачи бизнеса.
+Сейчас я развиваю собственную продуктовую и R&D-практику **RomeoWorx** — здесь я создаю и тестирую практичные AI-инструменты, системы автоматизации и контроля качества, которые можно напрямую адаптировать под задачи бизнеса.
 
 ### Ключевые проекты
 
@@ -74,9 +74,9 @@ Hi! I'm **Roman Timoshenko (Romeo Timony)** — a **Technical Project Manager, S
 
 ---
 
-### Current Focus — RomeoWorks
+### Current Focus — RomeoWorx
 
-Through my product & R&D practice **RomeoWorks**, I design and ship practical AI assistants, `n8n` + `Python` automations, Telegram bots, and release quality platforms that can be directly tailored to client workflows.
+Through my product & R&D practice **RomeoWorx**, I design and ship practical AI assistants, `n8n` + `Python` automations, Telegram bots, and release quality platforms that can be directly tailored to client workflows.
 
 ### Featured Projects
 
