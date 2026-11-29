@@ -46,7 +46,7 @@
 - **[QA Assistant Telegram](https://github.com/Romeo-Timony/qa-assistant-telegram)** — корпоративный Telegram-ассистент на `n8n`, `OpenAI`, `PostgreSQL` и `Langfuse` для работы с базой знаний, генерации чек-листов и экспорта артефактов.
 - **[Onboarding Bot](https://github.com/Romeo-Timony/onboarding-bot)** — AI Telegram-бот для адаптации, интерактивного обучения сотрудников по регламентам компании и автоматического тестирования с сохранением результатов и итогового резюме в PostgreSQL (Python, aiogram 3, OpenAI, Docker).
 - **[Massage Bot](https://github.com/Romeo-Timony/massage-bot)** — двухботовый AI Telegram-сервис для вежливого диалогового опроса клиентов перед записью на массаж, сбора анкеты и мгновенной передачи структурированной заявки администратору (Python, aiogram 3, OpenAI, Pydantic v2, Docker).
-- **[Sminex Mobile Autotests](https://github.com/Romeo-Timony/sminex-mobile)** — каркас автотестов для Android-приложения на `Python`, `Appium`, `Pytest`, `WireMock` и `Allure`.
+- **[Sminex Mobile Autotests](https://github.com/Romeo-Timony/sminex-mobile)** — фреймворк автотестов Android-приложения (UI, API и E2E) на базе Python, Appium, Pytest и Page Object с изолированным мокированием бэкенда и OTP через WireMock, отчётами Allure (скриншоты и видео падений), GitHub Actions CI и синхронизацией покрытия с Qase TMS.
 
 ---
 
@@ -91,7 +91,7 @@ Through my product & R&D practice **RomeoWorx**, I design and ship practical AI 
 - **[QA Assistant Telegram](https://github.com/Romeo-Timony/qa-assistant-telegram)** — Telegram knowledge & test-artifact assistant built with `n8n`, `OpenAI`, `PostgreSQL`, and `Langfuse`.
 - **[Onboarding Bot](https://github.com/Romeo-Timony/onboarding-bot)** — AI-powered Telegram employee training and assessment bot that teaches company guidelines interactively, answers follow-up questions, runs step-by-step quizzes, and stores scores and summaries in PostgreSQL (Python, aiogram 3, OpenAI, Docker).
 - **[Massage Bot](https://github.com/Romeo-Timony/massage-bot)** — Dual-bot AI Telegram booking and lead-intake assistant that conducts a natural pre-visit client survey and delivers structured booking cards to the administrator (Python, aiogram 3, OpenAI, Pydantic v2, Docker).
-- **[Sminex Mobile Autotests](https://github.com/Romeo-Timony/sminex-mobile)** — Android UI/API/E2E test automation architecture using `Python`, `Appium`, `Pytest`, `WireMock`, and `Allure`.
+- **[Sminex Mobile Autotests](https://github.com/Romeo-Timony/sminex-mobile)** — Android UI, API & E2E test automation framework built with Python, Appium, Pytest, and Page Object Model featuring isolated WireMock backend/OTP mocking, Allure failure artifacts (screenshots & screen recordings), GitHub Actions CI, and Qase TMS coverage sync.
 
 ---
 
