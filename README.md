@@ -10,6 +10,7 @@
 <a href="https://t.me/romeo_timony"><img src="https://img.shields.io/badge/Telegram-@romeo__timony-0EA5E9?style=for-the-badge&labelColor=161B22&logo=telegram&logoColor=38BDF8" alt="Telegram" /></a>
 <a href="https://www.linkedin.com/in/romeo-timony/"><img src="https://img.shields.io/badge/LinkedIn-romeo--timony-8B5CF6?style=for-the-badge&labelColor=161B22&logo=linkedin&logoColor=A78BFA" alt="LinkedIn" /></a>
 <a href="mailto:roman.timoshenko@gmail.com"><img src="https://img.shields.io/badge/Email-roman.timoshenko%40gmail.com-10B981?style=for-the-badge&labelColor=161B22&logo=gmail&logoColor=34D399" alt="Email" /></a>
+<a href="https://hh.ru/resume/ef5141daff0d4973ca0039ed1f624161564b4a"><img src="https://img.shields.io/badge/CV-hh.ru-E11D48?style=for-the-badge&labelColor=161B22&logo=readthedocs&logoColor=FDA4AF" alt="CV · hh.ru" /></a>
 
 <br />
 
@@ -199,6 +200,6 @@ Hi! I'm **Roman Timoshenko (Romeo Timony)** — a **Technical Project Manager, S
 <div align="center">
 
 💬 **Спросите мой живой AI-ассистент 24/7 / Chat with my live AI assistant 24/7**  
-**[ask-romeo.ru](https://ask-romeo.ru)** &nbsp;·&nbsp; **[Telegram](https://t.me/romeo_timony)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/romeo-timony/)**
+**[ask-romeo.ru](https://ask-romeo.ru)** &nbsp;·&nbsp; **[Telegram](https://t.me/romeo_timony)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/romeo-timony/)** &nbsp;·&nbsp; **[hh.ru](https://hh.ru/resume/ef5141daff0d4973ca0039ed1f624161564b4a)**
 
 </div>
